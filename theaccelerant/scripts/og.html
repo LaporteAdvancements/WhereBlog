@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Newsreader:opsz,wght@6..72,300&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;padding:0}
+  body{width:1200px;height:630px;background:#0B0B0E;overflow:hidden;position:relative;
+       font-family:'Instrument Serif',serif;-webkit-font-smoothing:antialiased}
+  .mass-a{position:absolute;top:-30%;left:-12%;width:70%;height:140%;border-radius:50%;
+          background:radial-gradient(circle at 50% 50%, rgba(142,59,39,0.30), transparent 68%);filter:blur(90px)}
+  .mass-b{position:absolute;bottom:-45%;right:-15%;width:80%;height:150%;border-radius:50%;
+          background:radial-gradient(circle at 50% 50%, rgba(34,34,43,0.85), transparent 66%);filter:blur(110px)}
+  .floor{position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(to top,#0B0B0E 12%,transparent 100%)}
+  .mono{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:330px;opacity:.9}
+  .stack{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  h1{margin:0;font-size:96px;line-height:1.02;letter-spacing:-0.025em;color:#DAD7D0;font-weight:400}
+  p{margin:26px 0 0;font-family:'Newsreader',Georgia,serif;font-weight:300;font-size:24px;color:#7C7A76}
+  .rule{position:absolute;left:0;right:0;bottom:0;height:1px;
+        background:linear-gradient(to right,transparent,rgba(218,215,208,0.14),transparent)}
+</style></head>
+<body>
+  <div class="mass-a"></div><div class="mass-b"></div><div class="floor"></div>
+  <svg class="mono" viewBox="0 0 600 760">
+    <defs>
+      <linearGradient id="mono" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#2A2833"/><stop offset="48%" stop-color="#17161C"/><stop offset="100%" stop-color="#0B0B0E"/>
+      </linearGradient>
+      <filter id="soften" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="16"/></filter>
+    </defs>
+    <path d="M200 760 V300 A100 100 0 0 1 400 300 V760 Z" fill="url(#mono)" filter="url(#soften)"/>
+  </svg>
+  <div class="stack"><h1>The Accelerant</h1><p>Dispatches from the near side of the future.</p></div>
+  <div class="rule"></div>
+</body></html>
